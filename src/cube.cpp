@@ -1,7 +1,7 @@
 #include "cube.h"
 
 Cube::Cube()
-    : spriteSheets("../assets/sprites/blocks.png"),
+    : spriteSheets("assets/sprites/blocks.png"),
     terrainVA(sf::PrimitiveType::Triangles)
 {
     heightMap = std::vector<std::vector<float>>(CUBES, std::vector<float>(CUBES));
